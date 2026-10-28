@@ -395,7 +395,7 @@ export default async function Home({ params }) {
             <div className="dir-list">
               {DIRECTIONS.map((d, i) => (
                 <Reveal
-                  as={Link}
+                  as="link"
                   key={d.slug}
                   href={link(`/dostavka/${d.slug}`)}
                   className="dir-row"
@@ -932,7 +932,7 @@ export default async function Home({ params }) {
             </div>
             <div className="blog-feat">
               <Reveal
-                as={Link}
+                as="link"
                 href={link(`/blog/${ARTICLES[0].slug}`)}
                 className="blog-main"
               >
@@ -962,7 +962,7 @@ export default async function Home({ params }) {
               <div className="blog-side">
                 {ARTICLES.slice(1).map((a, i) => (
                   <Reveal
-                    as={Link}
+                    as="link"
                     key={a.slug}
                     href={link(`/blog/${a.slug}`)}
                     className="blog-mini"
