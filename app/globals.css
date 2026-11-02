@@ -11,24 +11,30 @@
   right: 0;
   width: 100%;
   height: 100vh;
-  background-color: #0d1117; /* O'zingizning dizayningizga mos to'q fon rangi (masalan, qora yoki navy) */
-  z-index: 1000; /* Boshqa elementlardan ustun turishi uchun */
+  background-color: #0d1117; /* To'q fon (agar menyu qora bo'lishi kerak bo'lsa) yoki #ffffff (oq bo'lishi kerak bo'lsa) */
+  color: #fff; /* Matnlar rangi ko'rinishi uchun */
+  z-index: 1000;
   display: flex;
   flex-direction: column;
   padding: 80px 24px 24px;
-  /* Agar yashirin holatda bo'lsa transition va transform'lar ham bo'lishi mumkin */
+  gap: 16px; /* Elementlar orasidagi masofa */
+
+  /* Menyuning ochilib-yopilishi uchun (agar oldin yozilmagan bo'lsa) */
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
 }
 
-/* Menyuni yopish tugmasi uchun (agar kerak bo'lsa) */
-.mobile-menu__close {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  background: none;
-  border: none;
-  color: #fff;
-  font-size: 24px;
-  cursor: pointer;
+/* Menyusi ochiq holatdagi holati */
+.mobile-menu[data-open="1"] {
+  transform: translateX(0);
+}
+
+/* Menyudagi havolalar dizayni */
+.mobile-menu a {
+  color: #fff; /* Agar fon qora bo'lsa, matn oq bo'lishi kerak */
+  font-size: 18px;
+  text-decoration: none;
+  padding: 8px 0;
 }
 
 :root {
@@ -3501,22 +3507,28 @@ textarea.lm__field {
   right: 0;
   width: 100%;
   height: 100vh;
-  background-color: #0d1117; /* O'zingizning dizayningizga mos to'q fon rangi (masalan, qora yoki navy) */
-  z-index: 1000; /* Boshqa elementlardan ustun turishi uchun */
+  background-color: #0d1117; /* To'q fon (agar menyu qora bo'lishi kerak bo'lsa) yoki #ffffff (oq bo'lishi kerak bo'lsa) */
+  color: #fff; /* Matnlar rangi ko'rinishi uchun */
+  z-index: 1000;
   display: flex;
   flex-direction: column;
   padding: 80px 24px 24px;
-  /* Agar yashirin holatda bo'lsa transition va transform'lar ham bo'lishi mumkin */
+  gap: 16px; /* Elementlar orasidagi masofa */
+
+  /* Menyuning ochilib-yopilishi uchun (agar oldin yozilmagan bo'lsa) */
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
 }
 
-/* Menyuni yopish tugmasi uchun (agar kerak bo'lsa) */
-.mobile-menu__close {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  background: none;
-  border: none;
-  color: #fff;
-  font-size: 24px;
-  cursor: pointer;
+/* Menyusi ochiq holatdagi holati */
+.mobile-menu[data-open="1"] {
+  transform: translateX(0);
+}
+
+/* Menyudagi havolalar dizayni */
+.mobile-menu a {
+  color: #fff; /* Agar fon qora bo'lsa, matn oq bo'lishi kerak */
+  font-size: 18px;
+  text-decoration: none;
+  padding: 8px 0;
 }
