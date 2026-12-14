@@ -14,11 +14,8 @@ function entry(path, changeFrequency, priority) {
     },
   };
 
-  const currentDate = new Date().toISOString();
-
   return LOCALES.map((lang) => ({
     url: absHref(lang, path),
-    lastModified: currentDate,
     changeFrequency,
     priority,
     alternates,

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr } from "../../../lib/locales";
+import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr, socialFor } from "../../../lib/locales";
 import Header from "../../../components/Header";
 import Footer from "../../../components/Footer";
 import PageHero from "../../../components/PageHero";
@@ -18,6 +18,7 @@ export async function generateMetadata({ params }) {
     title: tr(META.title, lang),
     description: tr(META.description, lang),
     alternates: alternatesFor("/blog", lang),
+    ...socialFor("/blog", lang, tr(META.title, lang), tr(META.description, lang)),
   };
 }
 
@@ -30,7 +31,7 @@ export default async function Blog({ params }) {
       <main>
         <PageHero lang={lang}
           crumb="Блог"
-          img="/img/parcels.jpg"
+          img="/img/parcels.webp"
           title="Блог и гайды по доставке"
           sub="Разбираем, как заказывать и выкупать товары из-за рубежа выгодно, без ошибок и лишних переплат."
         />

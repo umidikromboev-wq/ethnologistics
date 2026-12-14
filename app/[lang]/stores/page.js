@@ -22,7 +22,7 @@ export default function StoresPage() {
       <main>
         <PageHero lang={lang}
           crumb="Магазины"
-          img="/img/parcels.jpg"
+          img="/img/parcels.webp"
           title="Лучшие магазины для покупок с доставкой в Узбекистан"
           sub="Заказывайте в этих магазинах и получайте посылки в Узбекистане через Ethno Logistics — мы выкупим, привезём и оформим таможню."
         />
@@ -51,7 +51,7 @@ export default function StoresPage() {
           </div>
         </section>
         <section className="fullbleed">
-          <img className="fullbleed__bg" src="/img/warehouse.jpg" alt="" width="1600" height="900" loading="lazy" />
+          <img className="fullbleed__bg" src="/img/warehouse.webp" alt="" width="1600" height="900" loading="lazy" />
           <div className="fullbleed__inner">
             <h2>{<T s={"Не нашли нужный магазин?"} />}</h2>
             <p className="lead">{<T s={"Мы выкупаем товар в любом зарубежном магазине — даже там, где нет доставки в Узбекистан."} />}</p>

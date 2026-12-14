@@ -12,7 +12,7 @@ const Soc = {
 
 export default function Footer({ lang = "ru" }) {
   const link = (p) => href(lang, p);
-  const marqueeImgs = ["/img/warehouse.jpg", "/img/plane.jpg", "/img/courier.jpg", "/img/parcels.jpg", "/img/buyer.jpg", "/img/hero.jpg"];
+  const marqueeImgs = ["/img/warehouse.webp", "/img/plane.webp", "/img/courier.webp", "/img/parcels.webp", "/img/buyer.webp", "/img/hero.webp"];
   return (
     <footer className="foot">
       <div className="foot-marquee" aria-hidden="true">

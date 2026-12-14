@@ -85,42 +85,42 @@ const DIRECTIONS = [
   {
     name: "Россия · Москва",
     slug: "rossiya",
-    img: "/img/warehouse.jpg",
+    img: "/img/warehouse.webp",
     eta: "Экспресс 3–5 дней",
     price: "от $12/кг",
   },
   {
     name: "Казахстан · Алматы",
     slug: "kazakhstan",
-    img: "/img/parcels.jpg",
+    img: "/img/parcels.webp",
     eta: "Экспресс 3–5 дней",
     price: "от $8/кг",
   },
   {
     name: "Кыргызстан · Бишкек",
     slug: "kyrgyzstan",
-    img: "/img/courier.jpg",
+    img: "/img/courier.webp",
     eta: "Экспресс 3–5 дней",
     price: "от $8/кг",
   },
   {
     name: "Турция · Стамбул",
     slug: "turciya",
-    img: "/img/plane.jpg",
+    img: "/img/plane.webp",
     eta: "Авиа · от 2 кг",
     price: "от $8/кг",
   },
   {
     name: "ОАЭ · Дубай",
     slug: "oae",
-    img: "/img/buyer.jpg",
+    img: "/img/buyer.webp",
     eta: "Авиа · от 2 кг",
     price: "от $8/кг",
   },
   {
     name: "Китай · Гуанчжоу",
     slug: "kitay",
-    img: "/img/hero.jpg",
+    img: "/img/hero.webp",
     eta: "Выкуп и логистика",
     price: "расчёт",
   },
@@ -129,32 +129,32 @@ const DIRECTIONS = [
 const SERVICES = [
   {
     t: "Авиаперевозки",
-    img: "/img/plane.jpg",
+    img: "/img/plane.webp",
     d: "Срочные грузы по воздуху из 8 стран. Тариф «Ультра» — за 36 часов; спец-лекарства и оборудование возили за 6–7 часов. Любой вес и габарит.",
   },
   {
     t: "Наземные перевозки",
-    img: "/img/courier.jpg",
+    img: "/img/courier.webp",
     d: "Авто-доставка для объёмных партий. Берём негабарит и сложные грузы, от которых отказываются другие. Оплата при получении — картой или наличными.",
   },
   {
     t: "Решения для бизнеса",
-    img: "/img/warehouse.jpg",
+    img: "/img/warehouse.webp",
     d: "Импорт и регулярные поставки под ключ для маркетплейсов и интернет-магазинов. Закуп в России из компаний без ВЭД-отдела, консолидация партий, документы — на нас.",
   },
   {
     t: "Частным лицам",
-    img: "/img/parcels.jpg",
+    img: "/img/parcels.webp",
     d: "Доставка покупок из зарубежных магазинов. Упаковка и поиск товара — бесплатно. Объединяем посылки ради экономии, отслеживание в боте @ethnologisticsbot.",
   },
   {
     t: "ETHNO Buyer — выкуп",
-    img: "/img/buyer.jpg",
+    img: "/img/buyer.webp",
     d: "Купим товар за вас в магазинах России, Турции, Европы, США, Кореи и Китая. Платите в сумах, поиск товара бесплатный — до 3 итераций.",
   },
   {
     t: "Трансграничные перевозки",
-    img: "/img/hero.jpg",
+    img: "/img/hero.webp",
     d: "Международная логистика между 8 странами с 2015 года. 8 собственных складов, ответственность за груз 100% — при утрате возмещаем полную стоимость.",
   },
 ];
@@ -174,7 +174,7 @@ export default async function Home({ params }) {
         <section className="hero-v" data-dark-hero="1">
           <img
             className="hero-v__bg"
-            src="/img/hero.jpg"
+            src="/img/hero.webp"
             alt="Международная доставка Ethno Logistics"
             width="1600"
             height="900"
@@ -384,7 +384,7 @@ export default async function Home({ params }) {
               </a>
               <div className="dir-figure">
                 <img
-                  src="/img/courier.jpg"
+                  src="/img/courier.webp"
                   alt="Грузоперевозки Ethno Logistics"
                   width="700"
                   height="525"
@@ -457,8 +457,8 @@ export default async function Home({ params }) {
         <section className="fullbleed">
           <img
             className="fullbleed__bg"
-            src="/img/plane.jpg"
-            alt=""
+            src="/img/plane.webp"
+            alt="Авиадоставка грузов Ethno Logistics в Узбекистан"
             width="1600"
             height="900"
             loading="lazy"
@@ -525,7 +525,7 @@ export default async function Home({ params }) {
               </div>
               <div className="b-photo">
                 <img
-                  src="/img/warehouse.jpg"
+                  src="/img/warehouse.webp"
                   alt="Склады Ethno"
                   width="600"
                   height="400"
@@ -622,7 +622,7 @@ export default async function Home({ params }) {
             <Reveal className="route" style={{ boxShadow: "var(--shadow)" }}>
               <div className="route__media" style={{ aspectRatio: "4/5" }}>
                 <img
-                  src="/img/buyer.jpg"
+                  src="/img/buyer.webp"
                   alt="Выкуп товаров из зарубежных магазинов"
                   width="700"
                   height="875"
@@ -938,8 +938,8 @@ export default async function Home({ params }) {
               >
                 <img
                   className="blog-main__bg"
-                  src="/img/parcels.jpg"
-                  alt=""
+                  src="/img/parcels.webp"
+                  alt="Посылки и грузы Ethno Logistics"
                   width="800"
                   height="500"
                   loading="lazy"

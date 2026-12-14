@@ -7,7 +7,7 @@ import {
   alternatesFor,
   tr,
   SITE_ORIGIN,
-  OG_LOCALE,
+  OG_LOCALE, socialFor
 } from "../../lib/locales";
 
 const DOMAIN_ROOT = "https://ethno-logistics.com";
@@ -65,14 +65,7 @@ export async function generateMetadata({ params }) {
     ],
     // Alternates va Canonical to'g'ri shakllanganini tekshirish lozim
     alternates: alternatesFor("/", lang),
-    openGraph: {
-      type: "website",
-      locale: OG_LOCALE[lang],
-      siteName: "Ethno Logistics",
-      title: tr(META.title, lang),
-      description: tr(META.ogDescription, lang),
-      url: `${SITE_ORIGIN}/${lang}`,
-    },
+    ...socialFor("/", lang, tr(META.title, lang), tr(META.ogDescription, lang)),
     verification: {
       google: "1NaT936chCZ-Y6EjwjDP-ybhUYFWr6NELFzQJK_VlZ8",
     },
@@ -157,6 +150,10 @@ export default async function RootLayout({ children, params }) {
   return (
     <html lang={lang} className={`${inter.variable} ${display.variable}`}>
       <head>
+        {/* Без JavaScript блоки .reveal не должны оставаться невидимыми */}
+        <noscript>
+          <style>{`.reveal{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

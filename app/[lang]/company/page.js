@@ -1,5 +1,5 @@
 import LeadButton from "../../../components/LeadButton";
-import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr } from "../../../lib/locales";
+import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr, socialFor } from "../../../lib/locales";
 import Header from "../../../components/Header";
 import Footer from "../../../components/Footer";
 import PageHero from "../../../components/PageHero";
@@ -20,6 +20,7 @@ export async function generateMetadata({ params }) {
     title: tr(META.title, lang),
     description: tr(META.description, lang),
     alternates: alternatesFor("/company", lang),
+    ...socialFor("/company", lang, tr(META.title, lang), tr(META.description, lang)),
   };
 }
 
@@ -31,7 +32,7 @@ export default async function CompanyPage({ params }) {
       <main>
         <PageHero lang={lang}
           crumb="О компании"
-          img="/img/warehouse.jpg"
+          img="/img/warehouse.webp"
           title={COMPANY.title}
           sub={COMPANY.text}
         >

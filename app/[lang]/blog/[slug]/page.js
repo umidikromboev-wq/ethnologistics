@@ -5,7 +5,7 @@ import {
   href,
   absHref,
   alternatesFor,
-  tr,
+  tr, socialFor
 } from "../../../../lib/locales";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }) {
     title,
     description,
     alternates: alternatesFor(`/blog/${slug}`, lang),
-    openGraph: { title, description, type: "article" },
+    ...socialFor(`/blog/${slug}`, lang, title, description, a.image, "article"),
   };
 }
 

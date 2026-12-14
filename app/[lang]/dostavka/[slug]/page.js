@@ -1,5 +1,5 @@
 import LeadButton from "../../../../components/LeadButton";
-import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr } from "../../../../lib/locales";
+import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr, socialFor } from "../../../../lib/locales";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Header from "../../../../components/Header";
@@ -24,6 +24,7 @@ export async function generateMetadata({ params }) {
     title: tr(`Доставка из ${d.countryGen} в Узбекистан`, lang),
     description: tr(d.intro, lang).slice(0, 160),
     alternates: alternatesFor(`/dostavka/${d.slug}`, lang),
+    ...socialFor(`/dostavka/${d.slug}`, lang, tr(`Доставка из ${d.countryGen} в Узбекистан`, lang), tr(d.intro, lang).slice(0, 160)),
   };
 }
 

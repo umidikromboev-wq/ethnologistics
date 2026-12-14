@@ -67,7 +67,7 @@ export default function Globe() {
         width={dim}
         height={dim}
         backgroundColor="rgba(0,0,0,0)"
-        globeImageUrl="/img/earth.jpg"
+        globeImageUrl="/img/earth.webp"
         atmosphereColor="#5b9bd6"
         atmosphereAltitude={0.18}
         arcsData={ARCS}

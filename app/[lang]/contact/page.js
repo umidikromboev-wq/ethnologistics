@@ -1,5 +1,5 @@
 import LeadButton from "../../../components/LeadButton";
-import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr } from "../../../lib/locales";
+import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr, socialFor } from "../../../lib/locales";
 import Header from "../../../components/Header";
 import Footer from "../../../components/Footer";
 import PageHero from "../../../components/PageHero";
@@ -19,6 +19,7 @@ export async function generateMetadata({ params }) {
     title: tr(META.title, lang),
     description: tr(META.description, lang),
     alternates: alternatesFor("/contact", lang),
+    ...socialFor("/contact", lang, tr(META.title, lang), tr(META.description, lang)),
   };
 }
 
@@ -30,7 +31,7 @@ export default async function ContactPage({ params }) {
       <main>
         <PageHero lang={lang}
           crumb="Контакты"
-          img="/img/courier.jpg"
+          img="/img/courier.webp"
           title="Контакты Ethno Logistics"
           sub="Филиалы в 8 странах. Новым клиентам отвечаем в течение 60 минут в рабочее время."
         >

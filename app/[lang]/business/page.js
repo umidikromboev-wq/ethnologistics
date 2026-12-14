@@ -1,5 +1,5 @@
 import LeadButton from "../../../components/LeadButton";
-import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr } from "../../../lib/locales";
+import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr, socialFor } from "../../../lib/locales";
 import Header from "../../../components/Header";
 import Footer from "../../../components/Footer";
 import PageHero from "../../../components/PageHero";
@@ -20,6 +20,7 @@ export async function generateMetadata({ params }) {
     title: tr(META.title, lang),
     description: tr(META.description, lang),
     alternates: alternatesFor("/business", lang),
+    ...socialFor("/business", lang, tr(META.title, lang), tr(META.description, lang)),
   };
 }
 
@@ -31,7 +32,7 @@ export default async function BusinessPage({ params }) {
       <main>
         <PageHero lang={lang}
           crumb="Для бизнеса"
-          img="/img/warehouse.jpg"
+          img="/img/warehouse.webp"
           title="Логистика для бизнеса любого масштаба"
           sub="Доставка, адаптированная под ваш бизнес: гибкие тарифы, удобные условия и сроки, интеграция и персональный менеджер."
         >
@@ -55,7 +56,7 @@ export default async function BusinessPage({ params }) {
         </section>
 
         <section className="fullbleed">
-          <img className="fullbleed__bg" src="/img/plane.jpg" alt="" width="1600" height="900" loading="lazy" />
+          <img className="fullbleed__bg" src="/img/plane.webp" alt="Грузоперевозки для бизнеса — Ethno Logistics" width="1600" height="900" loading="lazy" />
           <div className="fullbleed__inner">
             <h2>{<T s={"Соберём доставку под ваш бизнес"} />}</h2>
             <p className="lead">{<T s={"Подключайте только нужные услуги. Не нашли подходящих опций — найдём индивидуальное решение."} />}</p>

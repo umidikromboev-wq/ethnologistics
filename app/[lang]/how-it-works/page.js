@@ -1,5 +1,5 @@
 import LeadButton from "../../../components/LeadButton";
-import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr } from "../../../lib/locales";
+import { LOCALES, normalizeLang, href, absHref, alternatesFor, tr, socialFor } from "../../../lib/locales";
 import Header from "../../../components/Header";
 import Footer from "../../../components/Footer";
 import PageHero from "../../../components/PageHero";
@@ -20,6 +20,7 @@ export async function generateMetadata({ params }) {
     title: tr(META.title, lang),
     description: tr(META.description, lang),
     alternates: alternatesFor("/how-it-works", lang),
+    ...socialFor("/how-it-works", lang, tr(META.title, lang), tr(META.description, lang)),
   };
 }
 
@@ -42,7 +43,7 @@ export default async function WorksPage({ params }) {
       <main>
         <PageHero lang={lang}
           crumb="Как это работает"
-          img="/img/courier.jpg"
+          img="/img/courier.webp"
           title="Как это работает — от заказа до вашей двери"
           sub="8 простых шагов: зарегистрируйтесь, получите адрес склада за границей, купите товар — остальное берём на себя."
         >
